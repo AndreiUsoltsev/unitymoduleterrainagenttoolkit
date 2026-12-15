@@ -1,0 +1,21 @@
+{
+  "name": "TerrainAgentToolkit.Tests",
+  "rootNamespace": "InteractiveSoftware.TerrainAgentToolkit",
+  "references": [
+    "TerrainAgentToolkit.Editor",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll",
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ]
+}

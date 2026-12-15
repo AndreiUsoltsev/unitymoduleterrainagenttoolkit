@@ -1,0 +1,25 @@
+{
+  "name": "com.interactivesoftware.terrainagenttoolkit",
+  "version": "1.2.0",
+  "displayName": "Terrain Agent Toolkit",
+  "description": "Editor commands for analyzing, sculpting, painting and inspecting Unity Terrain via Unity Pipeline.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.pipeline": "1.1.0",
+    "com.unity.nuget.newtonsoft-json": "3.2.2",
+    "com.unity.modules.terrain": "1.0.0",
+    "com.unity.modules.terrainphysics": "1.0.0",
+    "com.unity.modules.imageconversion": "1.0.0",
+    "com.unity.render-pipelines.universal": "17.0.3"
+  },
+  "author": {
+    "name": "Interactive Software"
+  },
+  "samples": [
+    {
+      "displayName": "Amber Pass",
+      "description": "A 512 × 512 m alpine valley for URP with conifers, rock outcrops, wildflowers, hiking trails, a lake and six camera views. Open AmberPass.unity after import.",
+      "path": "Samples~/AmberPass"
+    }
+  ]
+}

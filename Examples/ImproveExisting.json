@@ -1,0 +1,39 @@
+{
+  "target": "Terrain",
+  "preview": true,
+  "previewMap": "heightmap",
+  "pixels": 1024,
+  "operations": [
+    {
+      "op": "smooth",
+      "strength": 0.25,
+      "region": {
+        "x": 120,
+        "z": 85,
+        "radius": 20,
+        "softness": 0.55
+      }
+    },
+    {
+      "op": "thermal_erosion",
+      "iterations": 3,
+      "talus": 38,
+      "rate": 0.2,
+      "region": {
+        "x": 120,
+        "z": 85,
+        "radius": 20,
+        "softness": 0.55
+      }
+    },
+    {
+      "op": "resnap_trees",
+      "region": {
+        "x": 120,
+        "z": 85,
+        "radius": 20,
+        "softness": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Highlands",
+  "width": 512,
+  "length": 512,
+  "height": 135,
+  "resolution": 513,
+  "pixels": 768,
+  "overlay": true,
+  "preview": true,
+  "previewMap": "geology",
+  "channel": "moisture",
+  "operations": [
+    {
+      "op": "generate_multilevel",
+      "seed": 321,
+      "baseHeight": 7,
+      "bands": [
+        {
+          "mode": "fbm",
+          "scale": 300,
+          "amplitude": 64,
+          "octaves": 5,
+          "warp": 85,
+          "warpScale": 180
+        },
+        {
+          "mode": "ridge",
+          "scale": 150,
+          "amplitude": 57,
+          "octaves": 4,
+          "warp": 38,
+          "warpScale": 95,
+          "seed": 70
+        },
+        {
+          "mode": "signed",
+          "scale": 19,
+          "amplitude": 4,
+          "octaves": 3,
+          "seed": 418
+        }
+      ]
+    },
+    {
+      "op": "hydraulic_erosion",
+      "seed": 1234,
+      "droplets": 36000,
+      "lifetime": 55,
+      "rate": 0.28
+    },
+    {
+      "op": "thermal_erosion",
+      "iterations": 8,
+      "talus": 35,
+      "rate": 0.55
+    }
+  ]
+}

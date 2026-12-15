@@ -1,0 +1,17 @@
+{
+  "name": "TerrainAgentToolkit.Editor",
+  "rootNamespace": "InteractiveSoftware.TerrainAgentToolkit",
+  "references": [
+    "Unity.Pipeline",
+    "Unity.Pipeline.Attributes"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": true,
+  "defineConstraints": []
+}

@@ -1,0 +1,127 @@
+{
+  "target": "Highlands",
+  "preview": true,
+  "previewMap": "vegetation",
+  "operations": [
+    {
+      "op": "paint_rules",
+      "rules": [
+        {
+          "layer": 1,
+          "masks": [
+            {
+              "type": "rock"
+            }
+          ]
+        },
+        {
+          "layer": 2,
+          "masks": [
+            {
+              "type": "scree"
+            }
+          ]
+        },
+        {
+          "layer": 3,
+          "masks": [
+            {
+              "type": "moss",
+              "min": 0.47,
+              "fade": 0.22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "op": "scatter_hierarchy",
+      "seed": 321,
+      "water": 36,
+      "masks": [
+        {
+          "type": "height",
+          "max": 106,
+          "fade": 9
+        }
+      ],
+      "strata": [
+        {
+          "kind": "trees",
+          "prototype": 0,
+          "habitat": "scree",
+          "count": 130,
+          "spacing": 4,
+          "groupScale": 37,
+          "minSize": 0.6,
+          "maxSize": 1.55
+        },
+        {
+          "kind": "trees",
+          "prototype": 1,
+          "habitat": "forest",
+          "count": 470,
+          "spacing": 6,
+          "clearance": 3,
+          "groupScale": 54
+        },
+        {
+          "kind": "details",
+          "prototype": 0,
+          "habitat": "moisture",
+          "clearance": 1.8,
+          "density": 1,
+          "groupScale": 15,
+          "masks": [
+            {
+              "type": "proximity",
+              "kind": "trees",
+              "prototype": 1,
+              "max": 10,
+              "fade": 3
+            }
+          ]
+        },
+        {
+          "kind": "details",
+          "prototype": 1,
+          "habitat": "moss",
+          "clearance": 1,
+          "density": 3,
+          "groupScale": 9,
+          "masks": [
+            {
+              "type": "proximity",
+              "kind": "trees",
+              "prototype": 1,
+              "max": 5,
+              "fade": 2
+            }
+          ]
+        },
+        {
+          "kind": "details",
+          "prototype": 2,
+          "habitat": "sunlight",
+          "clearance": 0.8,
+          "density": 5,
+          "groupScale": 24,
+          "masks": [
+            {
+              "type": "proximity",
+              "kind": "trees",
+              "prototype": 1,
+              "min": 4,
+              "fade": 2
+            },
+            {
+              "type": "slope",
+              "max": 30,
+              "fade": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
