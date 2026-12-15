@@ -8,8 +8,6 @@
 
 Для установки из закрытого репозитория настройте доступ Git к GitHub. В Unity откройте Package Manager → Install package from git URL и введите `https://github.com/AndreiUsoltsev/unitymoduleterrainagenttoolkit.git`.
 
-В проекте Packages исходники уже лежат в `Assets/unitymoduleterrainagenttoolkit`. Для этого варианта в проекте нужны `com.unity.pipeline` 1.1.0, Newtonsoft JSON 3.2.2, URP 17 и стандартные модули Terrain, Terrain Physics и Image Conversion. Зависимости перечислены в `package.json`.
-
 В другом проекте Unity 6 откройте Package Manager → Install package from disk и выберите `package.json` отдельной копии модуля за пределами Assets. Для архива .tgz используйте Install package from tarball. Оставляйте в проекте только одну копию. Проверенная конфигурация — Unity 6000.7.0f1, Pipeline 1.1.0 и Unity CLI 1.3.0.
 
 ## Демо Amber Pass
