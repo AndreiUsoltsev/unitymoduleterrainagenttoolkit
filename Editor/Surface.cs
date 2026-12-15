@@ -3,7 +3,7 @@ using UnityEngine;
 using System.Linq;
 using System.Collections.Generic;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal sealed class Surface
     {

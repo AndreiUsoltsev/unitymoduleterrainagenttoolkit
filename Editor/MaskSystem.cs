@@ -3,7 +3,7 @@ using UnityEngine;
 using System.Collections.Generic;
 using System.IO;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal sealed class MaskSystem : IDisposable
     {

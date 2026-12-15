@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     // Work in metres. A closed brush boundary never exchanges material with excluded cells.
     internal sealed class Erosion

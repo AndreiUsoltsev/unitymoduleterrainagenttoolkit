@@ -1,6 +1,6 @@
 {
   "name": "TerrainAgentToolkit.Editor",
-  "rootNamespace": "InteractiveSoftware.TerrainAgentToolkit",
+  "rootNamespace": "TerrainAgentToolkit",
   "references": [
     "Unity.Pipeline",
     "Unity.Pipeline.Attributes"

@@ -3,7 +3,7 @@ using UnityEngine;
 using System.Linq;
 using System.IO;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal static class TerrainVisualizer
     {

@@ -1,6 +1,6 @@
 {
   "name": "TerrainAgentToolkit.Tests",
-  "rootNamespace": "InteractiveSoftware.TerrainAgentToolkit",
+  "rootNamespace": "TerrainAgentToolkit",
   "references": [
     "TerrainAgentToolkit.Editor",
     "UnityEngine.TestRunner",

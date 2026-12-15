@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     // A tile-wide drainage graph allows upstream catchments outside a local paint brush.
     internal sealed class Geology

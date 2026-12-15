@@ -1,6 +1,6 @@
 # Terrain Agent Toolkit
 
-Редакторный UPM-пакет Interactive Software для работы со стандартным Unity Terrain через группу `terrain` в Unity CLI. Код и тесты компилируются только для Editor. Сгенерированные TerrainData, слои и растительность остаются штатными ресурсами Unity.
+Редакторный UPM-пакет для работы со стандартным Unity Terrain через группу `terrain` в Unity CLI. Код и тесты компилируются только для Editor. Сгенерированные TerrainData, слои и растительность остаются штатными ресурсами Unity.
 
 ![Долина Amber Pass в Unity URP](Documentation~/AmberPass.png)
 
@@ -87,7 +87,7 @@ unity command test run --mode editor --filter-type assembly --filter TerrainAgen
 unity command console status --format json
 ```
 
-В проекте-потребителе для запуска тестов UPM добавьте `com.interactivesoftware.terrainagenttoolkit` в `testables` файла Packages/manifest.json. Тесты создают временные объекты, снимки и ассеты, затем удаляют их. Камеры требуют графического устройства.
+В проекте-потребителе для запуска тестов UPM добавьте `com.andreiusoltsev.terrainagenttoolkit` в `testables` файла Packages/manifest.json. Тесты создают временные объекты, снимки и ассеты, затем удаляют их. Камеры требуют графического устройства.
 
 ## Структура
 

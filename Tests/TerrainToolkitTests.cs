@@ -7,7 +7,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace InteractiveSoftware.TerrainAgentToolkit.Tests
+namespace TerrainAgentToolkit.Tests
 {
     public partial class TerrainToolkitTests
     {

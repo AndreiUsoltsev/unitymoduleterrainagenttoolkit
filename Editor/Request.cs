@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 [assembly: InternalsVisibleTo("TerrainAgentToolkit.Tests")]
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     // JSON input uses world XZ points. Missing regions deliberately mean the entire tile.
     #pragma warning disable CS0649

@@ -1,4 +1,4 @@
-Shader "Interactive Software/Terrain Geology"
+Shader "Terrain Agent Toolkit/Terrain Geology"
 {
     Properties
     {

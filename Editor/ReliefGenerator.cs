@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal static class ReliefGenerator
     {

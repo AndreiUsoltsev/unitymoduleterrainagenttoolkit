@@ -4,11 +4,11 @@ using UnityEditor;
 using UnityEngine.Rendering;
 using System.Linq;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal static class TerrainMaterial
     {
-        internal const string ShaderName = "Interactive Software/Terrain Geology";
+        internal const string ShaderName = "Terrain Agent Toolkit/Terrain Geology";
 
         public static void Apply(Terrain terrain, Request r, Report report, string label)
         {

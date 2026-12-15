@@ -2,7 +2,7 @@ using System;
 using UnityEngine;
 using System.Linq;
 
-namespace InteractiveSoftware.TerrainAgentToolkit
+namespace TerrainAgentToolkit
 {
     internal static class TerrainPainter
     {
