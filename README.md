@@ -6,9 +6,15 @@
 
 ## Установка
 
-Для установки из закрытого репозитория настройте доступ Git к GitHub. В Unity откройте Package Manager → Install package from git URL и введите `https://github.com/AndreiUsoltsev/unitymoduleterrainagenttoolkit.git`.
+1. В Unity откройте **Window → Package Management → Package Manager**.
+2. Нажмите **+** и выберите **Install package from git URL**.
+3. Вставьте адрес репозитория и нажмите **Install**:
 
-Проверенная конфигурация — Unity 6000.7.0f1, Pipeline 1.1.0 и Unity CLI 1.3.0.
+   ```text
+   https://github.com/AndreiUsoltsev/unitymoduleterrainagenttoolkit.git
+   ```
+
+Пакет проверен в Unity 6000.7.0f1 с Unity Pipeline 1.1.0 и Unity CLI 1.3.0.
 
 ## Демо Amber Pass
 
