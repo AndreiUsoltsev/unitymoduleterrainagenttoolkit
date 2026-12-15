@@ -8,6 +8,8 @@
 
 Для установки из закрытого репозитория настройте доступ Git к GitHub. В Unity откройте Package Manager → Install package from git URL и введите `https://github.com/AndreiUsoltsev/unitymoduleterrainagenttoolkit.git`.
 
+Проверенная конфигурация — Unity 6000.7.0f1, Pipeline 1.1.0 и Unity CLI 1.3.0.
+
 ## Демо Amber Pass
 
 В проекте с URP откройте Package Manager → Terrain Agent Toolkit → Samples → Amber Pass → Import. Откройте `AmberPass.unity` из импортированной папки в `Assets/Samples`. Если в проекте уже есть `Assets/AmberPass/AmberPass.unity`, откройте её напрямую. Повторный импорт создаст дубликаты с теми же GUID.
